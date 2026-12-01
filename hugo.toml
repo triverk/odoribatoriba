@@ -1,0 +1,12 @@
+baseURL = "https://YOUR-USERNAME.github.io/"
+languageCode = "ja-jp"
+title = "untitled"
+
+enableRobotsTXT = true
+
+[params]
+  description = "Personal archive"
+
+[permalinks]
+  tanka = "/tanka/:slug/"
+  note = "/note/:slug/"

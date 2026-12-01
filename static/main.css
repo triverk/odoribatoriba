@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #222222;
+
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    "Noto Sans JP",
+    sans-serif;
+
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.container {
+  max-width: 680px;
+  margin: 100px auto;
+  padding: 0 24px;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  font-size: 25px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.header p {
+  color: #888888;
+  font-size: 13px;
+}
+
+a {
+  color: #222222;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dddddd;
+  margin: 24px 0;
+}
+
+/* トップページ */
+
+.categories {
+  margin-top: 40px;
+}
+
+.category {
+  margin-bottom: 28px;
+}
+
+.category a {
+  font-size: 19px;
+}
+
+/* 記事一覧 */
+
+.posts {
+  margin-top: 32px;
+}
+
+.post-item {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  margin: 16px 0;
+}
+
+.post-item time {
+  color: #999999;
+  font-size: 13px;
+  min-width: 85px;
+}
+
+/* 記事本文 */
+
+article h1 {
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+article time {
+  color: #999999;
+  font-size: 13px;
+}
+
+.content {
+  margin-top: 40px;
+}
+
+.content p {
+  margin: 0 0 24px;
+}
+
+.content h2 {
+  font-size: 19px;
+  font-weight: 500;
+  margin-top: 48px;
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* フッター */
+
+footer {
+  margin-top: 80px;
+  font-size: 13px;
+  color: #888888;
+}
+
+footer a {
+  color: #888888;
+}
+
+/* スマートフォン */
+
+@media (max-width: 600px) {
+  .container {
+    margin-top: 60px;
+  }
+
+  .post-item {
+    gap: 12px;
+  }
+}

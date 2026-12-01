@@ -1,0 +1,29 @@
+{{ define "main" }}
+
+<header class="header">
+  <h1>
+    <a href="{{ "/" | relURL }}">{{ site.Title }}</a>
+  </h1>
+  <p>Personal archive</p>
+</header>
+
+<hr>
+
+<section class="categories">
+
+  <div class="category">
+    <a href="{{ "/tanka/" | relURL }}">短歌</a>
+  </div>
+
+  <div class="category">
+    <a href="{{ "/note/" | relURL }}">Note</a>
+  </div>
+
+</section>
+
+<footer>
+  <hr>
+  <a href="{{ "/" | relURL }}">Home</a>
+</footer>
+
+{{ end }}
