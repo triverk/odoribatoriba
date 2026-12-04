@@ -2,7 +2,7 @@
 
 <header class="header">
   <h1>
-    <a href="{{ "/" | relURL }}">{{ site.Title }}</a>
+    <a href="{{ "" | absURL }}">{{ site.Title }}</a>
   </h1>
   <p>Personal archive</p>
 </header>
@@ -12,18 +12,18 @@
 <section class="categories">
 
   <div class="category">
-    <a href="{{ "/tanka/" | relURL }}">短歌</a>
+    <a href="{{ "tanka/" | absURL }}">短歌</a>
   </div>
 
   <div class="category">
-    <a href="{{ "/note/" | relURL }}">Note</a>
+    <a href="{{ "note/" | absURL }}">Note</a>
   </div>
 
 </section>
 
 <footer>
   <hr>
-  <a href="{{ "/" | relURL }}">Home</a>
+  <a href="{{ "" | absURL }}">Home</a>
 </footer>
 
 {{ end }}
