@@ -5,7 +5,7 @@ title = "odoribatoriba"
 enableRobotsTXT = true
 
 [params]
-  description = "Personal archive"
+  description = "とりばけいの短歌とノート"
 
 [permalinks]
   tanka = "/tanka/:slug/"
