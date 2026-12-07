@@ -5,8 +5,8 @@
 body {
   margin: 0;
   padding: 0;
-  background: #ffffff;
-  color: #222222;
+  background: #0b1f3a;
+  color: #f5f7ff;
 
   font-family:
     -apple-system,
@@ -36,12 +36,12 @@ body {
 }
 
 .header p {
-  color: #888888;
+  color: #b8c7da;
   font-size: 13px;
 }
 
 a {
-  color: #222222;
+  color: #cfe3ff;
   text-decoration: none;
 }
 
@@ -51,7 +51,7 @@ a:hover {
 
 hr {
   border: none;
-  border-top: 1px solid #dddddd;
+  border-top: 1px solid #29415f;
   margin: 24px 0;
 }
 
@@ -83,7 +83,7 @@ hr {
 }
 
 .post-item time {
-  color: #999999;
+  color: #b8c7da;
   font-size: 13px;
   min-width: 85px;
 }
@@ -97,7 +97,7 @@ article h1 {
 }
 
 article time {
-  color: #999999;
+  color: #b8c7da;
   font-size: 13px;
 }
 
@@ -125,11 +125,11 @@ article time {
 footer {
   margin-top: 80px;
   font-size: 13px;
-  color: #888888;
+  color: #b8c7da;
 }
 
 footer a {
-  color: #888888;
+  color: #cfe3ff;
 }
 
 /* スマートフォン */
