@@ -1,7 +1,7 @@
 {{ define "main" }}
 
 <header class="header">
-  <a href="{{ "/" | relURL }}">{{ site.Title }}</a>
+  <a href="{{ "" | absURL }}">{{ site.Title }}</a>
 </header>
 
 <hr>
@@ -28,7 +28,7 @@
 
 <footer>
   <hr>
-  <a href="{{ "/" | relURL }}">Home</a>
+  <a href="{{ "" | absURL }}">Home</a>
 </footer>
 
 {{ end }}
