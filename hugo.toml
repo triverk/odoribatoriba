@@ -1,6 +1,6 @@
 baseURL = "https://triverk.github.io/odoribatoriba/"
 languageCode = "ja-jp"
-title = "toriba_odoriba"
+title = "odoribatoriba"
 
 enableRobotsTXT = true
 
