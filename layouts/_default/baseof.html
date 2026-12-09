@@ -13,7 +13,7 @@
   </title>
 
   {{ $description := .Description | default .Summary | default site.Params.description | plainify | htmlUnescape | strings.TrimSpace }}
-  {{ $shareImage := "images/social-card.jpg" | absURL }}
+  {{ $shareImage := "images/social-card.png" | absURL }}
   <meta name="description" content="{{ $description }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <meta property="og:locale" content="ja_JP">
