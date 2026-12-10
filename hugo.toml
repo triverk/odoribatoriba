@@ -10,3 +10,6 @@ enableRobotsTXT = true
 [permalinks]
   tanka = "/tanka/:slug/"
   note = "/note/:slug/"
+
+[markup.goldmark.renderer]
+  hardWraps = true
